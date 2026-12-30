@@ -1,26 +1,38 @@
-# 버스내비 개인정보처리방침
+# 미나미제작소 웹사이트
 
-안드로이드 앱 **버스내비**의 개인정보처리방침을 올려 두는 곳입니다.
-구글 플레이가 "누구나 열 수 있는 주소"를 요구해서 따로 만들었습니다.
+회사 소개와 **버스내비** 앱의 개인정보처리방침을 올려 두는 곳입니다.
+구글 플레이 조직 계정에 **조직 웹사이트**와 **개인정보처리방침 주소**가
+둘 다 필요해서 만들었습니다.
 
-공개 주소: https://sunjinmu9b.github.io/bus-nav-privacy/
+| 쪽 | 주소 |
+|---|---|
+| 회사 소개 (조직 웹사이트) | https://sunjinmu9b.github.io/minami/ |
+| 개인정보처리방침 | https://sunjinmu9b.github.io/minami/privacy.html |
 
-## 여기에는 방침 글 한 장만 있습니다
+## 여기에는 웹페이지 두 장만 있습니다
 
 앱의 소스 코드는 여기에 없습니다. 회사 업무 내용이 담겨 있어서
 **비공개 저장소**(`sunjinmu9b/bus-nav`)에 따로 두고 있습니다.
-이 저장소는 방침 글을 인터넷에 띄우려고 판 것이라 공개입니다.
+이 저장소는 웹에 띄우려고 판 것이라 공개입니다.
+
+## 일부러 안 적은 것
+
+- **대표자 이름** — 플레이스토어에 본명이 뜨지 않게 하려고 조직 계정으로
+  가는 것이라, 웹사이트에도 적지 않습니다
+- **상세 주소와 전화번호** — 아직 조직 전화번호를 안 정했습니다.
+  구글 트레이더 신고를 하면 어차피 공개되니, 그때 여기도 같이 채우면 됩니다
 
 ## 고치는 법
 
-`index.html` 한 파일뿐입니다. 고치고 올리면 1~2분 뒤 주소에 반영됩니다.
+파일 두 장(`index.html`, `privacy.html`)뿐입니다. 고치고 올리면
+1~2분 뒤 주소에 반영됩니다.
 
 ```powershell
-git -C C:\Projects\bus-nav-privacy add -A
-git -C C:\Projects\bus-nav-privacy commit -m "방침 고침"
-git -C C:\Projects\bus-nav-privacy push
+git -C C:\Projects\minami add -A
+git -C C:\Projects\minami commit -m "고친 내용"
+git -C C:\Projects\minami push
 ```
 
-**고칠 때는 맨 위의 날짜도 같이 바꾸세요.** 방침은 언제 기준인지가 중요합니다.
-`C:\Projects\bus-nav\docs\개인정보처리방침.md` 에 같은 내용이 글자만으로도
-들어 있으니, 두 곳을 같이 고쳐야 합니다.
+**방침을 고칠 때는 `privacy.html` 맨 위의 날짜도 같이 바꾸세요.**
+`C:\Projects\bus-nav\docs\개인정보처리방침.md` 에 같은 내용이 글자로도
+들어 있으니 두 곳을 같이 고쳐야 합니다.
